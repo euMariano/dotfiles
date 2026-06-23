@@ -1,0 +1,12 @@
+[tools]
+fd = "latest"
+go = "latest"
+python = "latest"
+ruby = "latest"
+starship = "latest"
+uv = "latest"
+
+[settings]
+
+[settings.ruby]
+compile = false
