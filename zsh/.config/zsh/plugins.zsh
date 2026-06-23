@@ -34,3 +34,5 @@ fpath+=( "$HOME/.cache/antidote/github.com/zsh-users/zsh-autosuggestions" )
 source "$HOME/.cache/antidote/github.com/zsh-users/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh"
 fpath+=( "$HOME/.cache/antidote/github.com/hlissner/zsh-autopair" )
 source "$HOME/.cache/antidote/github.com/hlissner/zsh-autopair/zsh-autopair.plugin.zsh"
+fpath+=( "$HOME/.cache/antidote/github.com/kutsan/zsh-system-clipboard" )
+source "$HOME/.cache/antidote/github.com/kutsan/zsh-system-clipboard/zsh-system-clipboard.plugin.zsh"

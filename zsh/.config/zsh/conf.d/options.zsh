@@ -3,6 +3,9 @@ setopt HIST_IGNORE_ALL_DUPS   # Não salva comandos duplicados no histórico
 setopt HIST_REDUCE_BLANKS     # Remove espaços em branco desnecessários dos comandos
 setopt AUTO_CD                # Se você digitar o caminho de uma pasta, ele dá 'cd' automático
 
+
+set -o vi
+
 # Configura o menu de completação visual (usa as setas para navegar)
 zstyle ':completion:*' menu select
 
