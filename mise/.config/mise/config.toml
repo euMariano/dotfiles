@@ -1,9 +1,11 @@
 [tools]
 fd = "latest"
 go = "latest"
+lua = "latest"
 python = "latest"
 ruby = "latest"
 starship = "latest"
+usage = "latest"
 uv = "latest"
 
 [settings]
