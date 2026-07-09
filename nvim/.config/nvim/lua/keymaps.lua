@@ -17,3 +17,5 @@ set("n", "<leader>u", function()
 end, {desc = "Toggle Builtin Undotree"}
 )
 
+set({"n"}, "vg", "ggVG", {desc = "select all"})
+

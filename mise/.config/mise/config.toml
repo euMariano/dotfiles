@@ -4,9 +4,11 @@ go = "latest"
 lua = "latest"
 python = "latest"
 ruby = "latest"
+rust = "latest"
 starship = "latest"
 usage = "latest"
 uv = "latest"
+yt-dlp = { version = "latest", rename_exe = "yt-dlp" }
 
 [settings]
 

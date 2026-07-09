@@ -4,6 +4,7 @@ vim.g.netrw_banner = 0
 
 opt.nu = true
 opt.relativenumber = true
+opt.cursorline = true
 
 opt.tabstop = 4
 opt.softtabstop = 4

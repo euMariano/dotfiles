@@ -8,3 +8,5 @@ export SAVEHIST=10000
 
 # eval "$(uv generate-shell-completion zsh)"
 # eval "$(uvx --generate-shell-completion zsh)"
+export fpath=(~/.config/zsh/functions $fpath)
+autoload -U compinit && compinit
