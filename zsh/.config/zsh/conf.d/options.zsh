@@ -15,3 +15,5 @@ zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"
 # Agrupa as completações por categoria (Comandos, Arquivos, Aliases...)
 zstyle ':completion:*' group-name ''
 zstyle ':completion:*:descriptions' format '%F{yellow}-- %d --%f'
+
+export PATH="$HOME/.local/bin:$PATH"

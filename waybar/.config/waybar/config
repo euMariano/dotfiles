@@ -1,0 +1,165 @@
+{
+  "exclusive": true,
+  "reload_style_on_change": true,
+  "position": "top",
+  "spacing": 0,
+  "height": 0,
+  "margin-top": 4,
+  "margin-left": 8,
+  "margin-right": 8,
+  "margin-bottom": 0,
+
+  "modules-left": [
+    "sway/workspaces",
+    "custom/separator",
+    "cpu",
+    "memory",
+    "pulseaudio#output"
+  ],
+  "modules-center": [
+    "clock",
+    "idle_inhibitor",
+    "mpris"
+  ],
+  "modules-right": [
+    "tray",
+    "custom/separator",
+    "backlight",
+    "bluetooth",
+    "pulseaudio#input",
+    "battery"
+  ],
+
+  "sway/workspaces": {
+    "disable-scroll": true,
+    "all-outputs": true,
+    "cursor": true,
+    "format": "{icon}",
+    "format-icons": {
+      "default": "",
+      "empty": "",
+      "focused": "",
+      "urgent": "󰀨"
+    }
+  },
+
+  "custom/separator": {
+    "format": "|", 
+    "tooltip": false
+  },
+
+  "cpu": {
+    "interval": 1,
+    "format": "CPU {icon}",
+    "format-icons": ["󰝦","󰪞","󰪟","󰪠","󰪡","󰪢","󰪣","󰪤","󰪥"],
+    "on-click": "flatpak run io.missioncenter.MissionCenter"
+  },
+
+  "memory": {
+    "interval": 1,
+    "format": "RAM {icon}",
+    "format-icons": ["󰝦","󰪞","󰪟","󰪠","󰪡","󰪢","󰪣","󰪤","󰪥"],
+    "max-length": 10,
+    "on-click": "flatpak run io.missioncenter.MissionCenter"
+  },
+
+  "clock": {
+    "format": "{:%A   %H:%M}",
+    "format-alt": "{:L%d %B %Y}",
+    "tooltip-format": "<span>{calendar}</span>",
+    "calendar": {
+      "mode": "month",
+      "mode-mon-col": 3,
+      "format": {
+        "month": "<span color='#ebbcba'><b>{}</b></span>",
+        "weekdays": "<span color='#f6c177'><b>{}</b></span>",
+        "today": "<span color='#eb6f92'><b>{}</b></span>"
+      }
+    }
+  },
+
+  "backlight": {
+    "device": "intel_backlight",
+    "format": "{icon}",
+    "tooltip-format": "Brilho: {percent}%",
+    "format-icons": ["󰃞", "󰃝", "󰃟", "󰃠"],
+    "scroll-step": 5
+  },
+
+  "network": {
+    "format-icons": ["󰤯", "󰤟", "󰤢", "󰤥", "󰤨"],
+    "format": "{icon}",
+    "format-wifi": "{icon}",
+    "format-ethernet": "󰌗",
+    "format-disconnected": "󰤮",
+    "tooltip-format-wifi": "{essid}\n⇣{bandwidthDownBytes} ⇡{bandwidthUpBytes}",
+    "on-click": "nm-connection-editor"
+  },
+
+  "battery": {
+    "format": "{capacity}% {icon}",
+    "format-discharging": "{capacity}% {icon}",
+    "format-charging": "{capacity}% {icon}",
+    "format-plugged": " {capacity}%",
+    "format-icons": {
+      "charging": ["󰢜", "󰂆", "󰂇", "󰂈", "󰢝", "󰂉", "󰢞", "󰂊", "󰂋", "󰂅"],
+      "default": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"]
+    },
+    "format-full": "󰂅 {capacity}%",
+    "interval": 5,
+    "states": {
+      "warning": 20,
+      "critical": 10
+    }
+  },
+
+  "bluetooth": {
+    "format": "",
+    "format-disabled": "󰂲",
+    "format-connected": "󰂱",
+    "tooltip-format": "Dispositivos: {num_connections}",
+    "on-click": "blueman-manager"
+  },
+
+  "pulseaudio#input": {
+    "format-source": "",
+    "format-source-muted": "",
+    "format": "{format_source}",
+    "tooltip-format": "Microfone: {source_volume}%",
+    "on-click": "pavucontrol",
+    "on-scroll-up": "pactl set-source-volume @DEFAULT_SOURCE@ +1%",
+    "on-scroll-down": "pactl set-source-volume @DEFAULT_SOURCE@ -1%"
+  },
+
+  "pulseaudio#output": {
+    "format": "VOL {icon}",
+    "tooltip-format": "Volume: {volume}%",
+    "format-muted": "",
+    "format-icons": {
+      "default": ["󰝦","󰪞","󰪟","󰪠","󰪡","󰪢","󰪣","󰪤","󰪥"]
+    },
+    "on-click": "pavucontrol"
+  },
+
+  "mpris": {
+    "format": "<span size='medium'> {title}</span>",
+    "format-paused": " ",
+    // "format-stoped": "",
+    "max-length": 20,
+    "ignored-players": ["firefox"]
+
+  },
+
+  "idle_inhibitor": {
+    "format": "{icon}",
+    "format-icons": {
+      "activated": "",
+      "deactivated": "󰾫"
+    }
+  },
+
+  "tray": {
+    "icon-size": 14,
+    "spacing": 10
+  }
+}

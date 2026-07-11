@@ -1,4 +1,4 @@
-#files: 1236	version: 5.9
+#files: 1246	version: 5.9
 
 _comps=(
 '-' '_precommand'
@@ -517,6 +517,8 @@ _comps=(
 'fold' '_fold'
 'folder' '_mh'
 'folders' '_mh'
+'foot' '_foot'
+'footclient' '_footclient'
 'fortune' '_fortune'
 'forw' '_mh'
 'fprev' '_mh'
@@ -531,6 +533,7 @@ _comps=(
 'functions' '_typeset'
 'fuser' '_fuser'
 'fusermount' '_fusermount'
+'fuzzel' '_fuzzel'
 'fwhois' '_whois'
 'fw_update' '_fw_update'
 'fwupdmgr' '_fwupdmgr'
@@ -982,6 +985,8 @@ _comps=(
 'makeinfo' '_texinfo'
 'make-kpkg' '_make-kpkg'
 'makepkg' '_pkgtool'
+'mako' '_mako'
+'makoctl' '_makoctl'
 'man' '_man'
 'manage.py' '_django'
 'manila' '_openstack'
@@ -1286,6 +1291,7 @@ _comps=(
 'pkill' '_pgrep'
 'plasmashell' '_plasmashell'
 'play' '_sox_ng'
+'playerctl' '_playerctl'
 'play_ng' '_sox_ng'
 'playwright' '_playwright'
 'pldd' '_pids'
@@ -1643,6 +1649,10 @@ _comps=(
 'swaplabel' '_swaplabel'
 'swapoff' '_swapoff'
 'swapon' '_swapon'
+'sway' '_sway'
+'swayidle' '_swayidle'
+'swaylock' '_swaylock'
+'swaymsg' '_swaymsg'
 'swift' '_swift'
 'swiftc' '_swift'
 'sw_vers' '_sw_vers'
@@ -2206,13 +2216,15 @@ bindkey '^[~' _bash_complete-word
 autoload -Uz _exercism _antidote _sesh _bat _bluetoothctl \
             _bootctl _busctl _bwrap _coredumpctl _curl \
             _dnf5 _dolphin _exercism _fastfetch _fd \
-            _firewalld _flatpak _ghostty _gum _hostnamectl \
-            _insmod _journalctl _kdeconnect _kde-inhibit _kernel-install \
-            _konsole _krunner _kscreen-doctor _libinput _localectl \
-            _loginctl _lsmod _mise _networkctl _nvme \
-            _oomctl _p11-kit _plasmashell _podman _pulseaudio \
-            _resolvectl _rg _rmmod _run0 _sd_bus_address \
-            _sd_hosts_or_user_at_host _sd_machines _sd_outputmodes _sd_unit_files _skopeo \
+            _firewalld _flatpak _foot _footclient _fuzzel \
+            _ghostty _gum _hostnamectl _insmod _journalctl \
+            _kdeconnect _kde-inhibit _kernel-install _konsole _krunner \
+            _kscreen-doctor _libinput _localectl _loginctl _lsmod \
+            _mako _makoctl _mise _networkctl _nvme \
+            _oomctl _p11-kit _plasmashell _playerctl _podman \
+            _pulseaudio _resolvectl _rg _rmmod _run0 \
+            _sd_bus_address _sd_hosts_or_user_at_host _sd_machines _sd_outputmodes _sd_unit_files \
+            _skopeo _sway _swayidle _swaylock _swaymsg \
             _systemctl _systemd _systemd-analyze _systemd-delta _systemd-hwdb \
             _systemd-id128 _systemd-inhibit _systemd-path _systemd-run _systemd-tmpfiles \
             _systemsettings _timedatectl _toolbox _trust _udevadm \

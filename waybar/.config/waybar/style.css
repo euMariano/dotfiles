@@ -1,0 +1,143 @@
+/* --- Paleta de Cores Rosé Pine Moon --- */
+@define-color background #232136;
+@define-color surface    #2a273f;
+@define-color overlay    #393552;
+@define-color foreground #e0def4;
+@define-color muted      #908caa;
+@define-color love       #eb6f92;
+@define-color gold       #f6c177;
+@define-color rose       #ea9a97;
+@define-color pine       #3e8fb0;
+@define-color foam       #9ccfd8;
+@define-color iris       #c4a7e7;
+* {
+  border: none;
+  padding: 0px;
+  min-height: 0;
+  font-family: "JetBrains Mono Nerd Font", "Helvetica", sans-serif;
+  transition: background-color .3s ease-out;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+window#waybar {
+  background-color: transparent;
+}
+
+/* Efeito de Ilhas Flutuantes para os Três Blocos principais */
+.modules-left {
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  margin: 4px 0px;
+  background-color: rgba(31, 29, 46, 0.85); /* Surface com transparência */
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+  padding: 2px 8px;
+}
+
+.modules-center {
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  margin: 4px 0px;
+  background-color: rgba(31, 29, 46, 0.85);
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+  padding: 2px 12px;
+}
+
+.modules-right {
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  margin: 4px 0px;
+  background-color: rgba(31, 29, 46, 0.85);
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+  padding: 2px 8px;
+}
+
+/* Configuração de Espaçamento dos Módulos */
+#memory,
+#mpris,
+#tray,
+#cpu,
+#clock,
+#battery,
+#backlight,
+#network,
+#bluetooth,
+#pulseaudio,
+#idle_inhibitor {
+  color: @foreground;
+  min-width: 12px;
+  padding: 0 6px;
+  margin: 1px 2px;
+}
+
+/* Cores específicas para dar o contraste Rosé Pine */
+#clock { color: @iris; }
+#cpu { color: @foam; }
+#memory { color: @pine; }
+#network { color: @gold; }
+#pulseaudio.output { color: @rose; }
+#pulseaudio.input { color: @muted; }
+#battery { color: @foam; }
+#mpris { color: @rose; }
+#idle_inhibitor { color: @love; }
+
+/* Estilização dos Workspaces para o Sway */
+#workspaces button {
+  padding: 1px 6px;
+  color: @muted;
+  opacity: 0.5;
+  font-weight: 900;
+  background: transparent;
+}
+
+#workspaces button.focused {
+  color: @rose;   
+  opacity: 1.0;
+}
+
+#workspaces button.urgent {
+  color: @love;
+  opacity: 1.0;
+}
+
+#workspaces button:hover {
+  background: transparent;
+  color: @foreground;
+  opacity: 0.8;
+}
+
+#custom-separator {
+  color: @muted;
+  opacity: 0.3;
+  padding: 0 6px;
+}
+
+/* Animação Crítica da Bateria */
+@keyframes blink {
+  to {
+    background-color: @love;
+    color: @background;
+  }
+}
+
+#battery.critical:not(.charging) {
+  background-color: transparent;
+  color: @love;
+  animation-name: blink;
+  animation-duration: 0.5s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+/* Tooltips bonitos */
+tooltip {
+  padding: 6px;
+  background: @background;
+  border: 1px solid @overlay;
+  border-radius: 6px;
+}
+
+tooltip label {
+  color: @foreground;
+}
