@@ -34,6 +34,9 @@ opt.signcolumn = "yes"
 -- vim.o.cmdheight = 0
 opt.termguicolors = true
 
+opt.updatetime = 250
+opt.timeoutlen = 300
+
 vim.api.nvim_create_autocmd("TextYankPost", {
     desc = "Highlight when yanking text",
     callback = function()

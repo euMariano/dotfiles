@@ -1,4 +1,4 @@
-#files: 1246	version: 5.9
+#files: 1231	version: 5.9
 
 _comps=(
 '-' '_precommand'
@@ -108,7 +108,6 @@ _comps=(
 'basename' '_basename'
 'basenc' '_basenc'
 'bash' '_bash'
-'bat' '_bat'
 'batch' '_at'
 'baz' '_baz'
 'beadm' '_beadm'
@@ -372,7 +371,6 @@ _comps=(
 'dnf5' '_dnf5'
 'doas' '_doas'
 'docpad' '_docpad'
-'dolphin' '_dolphin'
 'domainname' '_yp'
 'do-release-upgrade' '_do-release-upgrade'
 'dos2unix' '_dos2unix'
@@ -465,11 +463,9 @@ _comps=(
 'fakeroot' '_fakeroot'
 'fallocate' '_fallocate'
 'false' '_nothing'
-'fastfetch' '_fastfetch'
 'fc' '_fc'
 'fc-list' '_xft_fonts'
 'fc-match' '_xft_fonts'
-'fd' '_fd'
 'feh' '_feh'
 'fetch' '_fetch'
 'fetchmail' '_fetchmail'
@@ -744,7 +740,6 @@ _comps=(
 'guilt-status' '_guilt'
 'guilt-top' '_guilt'
 'guilt-unapplied' '_guilt'
-'gum' '_gum'
 'guname' '_uname'
 'gunexpand' '_unexpand'
 'guniq' '_uniq'
@@ -863,10 +858,7 @@ _comps=(
 'jq' '_jq'
 'jrnl' '_jrnl'
 'kak' '_kak'
-'kcmshell5' '_systemsettings'
-'kcmshell6' '_systemsettings'
 'kdeconnect-cli' '_kdeconnect'
-'kde-inhibit' '_kde-inhibit'
 'kdump' '_kdump'
 'kernel-install' '_kernel-install'
 'keystone' '_openstack'
@@ -875,19 +867,14 @@ _comps=(
 'kill' '_kill'
 'killall' '_killall'
 'killall5' '_killall'
-'kinfocenter' '_systemsettings'
 'kioclient' '_kfmclient'
 'kitchen' '_kitchen'
 'kldload' '_kld'
 'kldunload' '_kld'
 'knock' '_knock'
 'konqueror' '_webbrowser'
-'konsole' '_konsole'
-'konsoleprofile' '_konsole'
 'kpartx' '_kpartx'
 'kpdf' '_pdf'
-'krunner' '_krunner'
-'kscreen-doctor' '_kscreen-doctor'
 'ksh' '_sh'
 'ksh88' '_sh'
 'ksh93' '_sh'
@@ -1017,6 +1004,7 @@ _comps=(
 'mere' '_mere'
 'merge' '_rcs'
 'mergechanges' '_mergechanges'
+'meson' '_meson'
 'metaflac' '_flac'
 'mformat' '_mtools'
 'mgv' '_pspdf'
@@ -1094,6 +1082,7 @@ _comps=(
 'mpc' '_mpc'
 'mplayer' '_mplayer'
 'mpstat' '_sysstat'
+'mpv' '_mpv'
 'mr' '_myrepos'
 'mrd' '_mtools'
 'mread' '_mtools'
@@ -1152,6 +1141,7 @@ _comps=(
 'nginx' '_nginx'
 'ngrep' '_ngrep'
 'nice' '_nice'
+'ninja' '_ninja'
 'nkf' '_nkf'
 'nl' '_nl'
 'nm' '_nm'
@@ -1289,7 +1279,6 @@ _comps=(
 'pkgrm' '_pkgrm'
 'pkgtool' '_pkgtool'
 'pkill' '_pgrep'
-'plasmashell' '_plasmashell'
 'play' '_sox_ng'
 'playerctl' '_playerctl'
 'play_ng' '_sox_ng'
@@ -1310,7 +1299,6 @@ _comps=(
 'pmpath' '_perl_modules'
 'pmvers' '_perl_modules'
 'podgrep' '_perl_modules'
-'podman' '_podman'
 'podpath' '_perl_modules'
 'podtoc' '_perl_modules'
 'poff' '_pon'
@@ -1524,7 +1512,6 @@ _comps=(
 'seq' '_seq'
 'serialver' '_java'
 'service' '_service'
-'sesh' '_sesh'
 'set' '_set'
 'setcap' '_setcap'
 'setfacl' '_setfacl'
@@ -1564,7 +1551,6 @@ _comps=(
 'skein256' '_cksum'
 'skein512' '_cksum'
 'skipstone' '_webbrowser'
-'skopeo' '_skopeo'
 'slabtop' '_slabtop'
 'slitex' '_tex'
 'slocate' '_locate'
@@ -1682,7 +1668,6 @@ _comps=(
 'systemd-tmpfiles' '_systemd-tmpfiles'
 'systemd-tty-ask-password-agent' '_systemd'
 'system_profiler' '_system_profiler'
-'systemsettings' '_systemsettings'
 'sysupgrade' '_sysupgrade'
 'tac' '_tac'
 'tacker' '_openstack'
@@ -1727,8 +1712,6 @@ _comps=(
 'todo' '_devtodo'
 'todo.sh' '_todo.sh'
 'toilet' '_toilet'
-'_toolbox' '_toolbox'
-'toolbox' '_toolbox'
 'top' '_top'
 'totdconfig' '_totd'
 'touch' '_touch'
@@ -2006,14 +1989,12 @@ _comps=(
 'xxd' '_xxd'
 'xz' '_xz'
 'xzcat' '_xz'
-'ya' '_ya'
 'yafc' '_yafc'
 'yamllint' '_yamllint'
 'yarn' '_yarn'
 'yash' '_sh'
 'yast' '_yast'
 'yast2' '_yast'
-'yazi' '_yazi'
 'ypbind' '_yp'
 'ypcat' '_yp'
 'ypmatch' '_yp'
@@ -2025,6 +2006,7 @@ _comps=(
 'ypwhich' '_yp'
 'ypxfr' '_yp'
 'ytalk' '_other_accounts'
+'yt-dlp' '_yt-dlp'
 'yum' '_yum'
 'yumdb' '_yum'
 'zargs' '_zargs'
@@ -2213,23 +2195,20 @@ bindkey '^[,' _history-complete-newer
 bindkey '^[/' _history-complete-older
 bindkey '^[~' _bash_complete-word
 
-autoload -Uz _exercism _antidote _sesh _bat _bluetoothctl \
-            _bootctl _busctl _bwrap _coredumpctl _curl \
-            _dnf5 _dolphin _exercism _fastfetch _fd \
-            _firewalld _flatpak _foot _footclient _fuzzel \
-            _ghostty _gum _hostnamectl _insmod _journalctl \
-            _kdeconnect _kde-inhibit _kernel-install _konsole _krunner \
-            _kscreen-doctor _libinput _localectl _loginctl _lsmod \
-            _mako _makoctl _mise _networkctl _nvme \
-            _oomctl _p11-kit _plasmashell _playerctl _podman \
-            _pulseaudio _resolvectl _rg _rmmod _run0 \
-            _sd_bus_address _sd_hosts_or_user_at_host _sd_machines _sd_outputmodes _sd_unit_files \
-            _skopeo _sway _swayidle _swaylock _swaymsg \
-            _systemctl _systemd _systemd-analyze _systemd-delta _systemd-hwdb \
-            _systemd-id128 _systemd-inhibit _systemd-path _systemd-run _systemd-tmpfiles \
-            _systemsettings _timedatectl _toolbox _trust _udevadm \
-            _udisks2 _upower _userdbctl _varlinkctl _wl-copy \
-            _wl-paste _wpctl _ya _yazi _zoxide \
+autoload -Uz _exercism _antidote _bluetoothctl _bootctl _busctl \
+            _bwrap _coredumpctl _curl _dnf5 _firewalld \
+            _flatpak _foot _footclient _fuzzel _ghostty \
+            _hostnamectl _insmod _journalctl _kernel-install _libinput \
+            _localectl _loginctl _lsmod _mako _makoctl \
+            _meson _mise _mpv _networkctl _ninja \
+            _nvme _oomctl _p11-kit _playerctl _pulseaudio \
+            _resolvectl _rg _rmmod _run0 _sd_bus_address \
+            _sd_hosts_or_user_at_host _sd_machines _sd_outputmodes _sd_unit_files _sway \
+            _swayidle _swaylock _swaymsg _systemctl _systemd \
+            _systemd-analyze _systemd-delta _systemd-hwdb _systemd-id128 _systemd-inhibit \
+            _systemd-path _systemd-run _systemd-tmpfiles _timedatectl _trust \
+            _udevadm _udisks2 _upower _userdbctl _varlinkctl \
+            _wl-copy _wl-paste _wpctl _yt-dlp _zoxide \
             _a2ps _a2utils _aap _abcde _absolute_command_paths \
             _ack _acpi _acpitool _acroread _adb \
             _add-zle-hook-widget _add-zsh-hook _alias _aliases _all_labels \

@@ -24,6 +24,7 @@
   "modules-right": [
     "tray",
     "custom/separator",
+    "sunset",
     "backlight",
     "bluetooth",
     "pulseaudio#input",
@@ -47,6 +48,13 @@
     "format": "|", 
     "tooltip": false
   },
+  // "sunset": {
+  //   "format": "",
+  //   "tooltip": false,
+  //   "on-click": "pkill wlsunset || wlsunset -l -23.5 -g -46.6 -t 4000 -T 6500",
+  //   "exec": "pgrep -x wlsunset &>/dev/null && echo '󰖔' || echo ''",
+  //   "interval": 2
+  // },
 
   "cpu": {
     "interval": 1,

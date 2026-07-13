@@ -75,6 +75,7 @@ window#waybar {
 #cpu { color: @foam; }
 #memory { color: @pine; }
 #network { color: @gold; }
+/* #sunset {color: @rose; } */
 #pulseaudio.output { color: @rose; }
 #pulseaudio.input { color: @muted; }
 #battery { color: @foam; }

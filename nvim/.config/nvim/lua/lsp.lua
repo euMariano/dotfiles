@@ -41,7 +41,7 @@ python_capabilities.window = {
     workDoneProgress = false, -- Diz ao servidor para NUNCA mandar progresso de indexação
 }
 
-vim.lsp.config("basedpyright" or "pyright", {
+vim.lsp.config("basedpyright", {
     capabilities = python_capabilities,
 })
 -- ==========================================================================

@@ -9,7 +9,7 @@ vim.keymap.set("n", "<A-k>", ":m .-2<CR>==", { desc = "moves current line up" })
 
 set("x", "p", [["_dP]], {desc = "Paste over selection without loosing yanked text"})
 set({"n", "v"}, "<leader>d", [["_d]], {desc = "delete without yanking"})
-set("n", "<C-c>", ":nohl<CR>", {desc = "Clear search highlights", silent = true})
+set("n", "<C-c>", "<cmd>nohl<CR>", {desc = "Clear search highlights", silent = true})
 set("n", "<leader>s", [[:%s/\<<C-r><C-w>\>/<C-r><C-w>/gI<Left><Left><Left>]], { desc = "Replace word cursor is on globally" })
 set("n", "<leader>u", function()
     vim.cmd.packadd("nvim.undotree")

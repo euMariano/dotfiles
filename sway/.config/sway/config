@@ -19,13 +19,13 @@ set $term ghostty
 set $menu pkill fuzzel || fuzzel
 set $browser firefox
 set $editor nvim
-set $explorer dolphin
+set $explorer GTK_THEME=rose-pine-gtk nautilus
 
 ### Output configuration
 #
 # Default wallpaper (more resolutions are available in /usr/share/backgrounds/sway/)
 # output * bg /usr/share/backgrounds/sway/Sway_Wallpaper_Blue_1920x1080.png fill
-exec swaybg -m fill -i /home/Mariano/Imagens/wallpaper/estático/linux.jpg
+exec swaybg -m fill -i/home/mariano/Imagens/wallpapers/dark-house-rain.png 
 #
 # Example configuration:
 #
@@ -39,7 +39,7 @@ exec swaybg -m fill -i /home/Mariano/Imagens/wallpaper/estático/linux.jpg
 #
 # --- Definição do Lock Estético (Rosé Pine + Seu Wallpaper) ---
 set $lock swaylock \
-    --image /home/Mariano/Imagens/wallpaper/estático/linux.jpg \
+    --image /home/mariano/Imagens/wallpapers/dark-house-rain.png \
     --scaling fill \
     --inside-color 1f1d2e \
     --ring-color ebbcba \
@@ -284,13 +284,13 @@ bindsym $mod+r mode "resize"
 #         inactive_workspace #32323200 #32323200 #5c5c5c
 #     }
 # }
-seat seat0 xcursor_theme miku-cursor-linux 24
-exec_always {
-    systemctl --user restart waybar
-    gsettings set org.gnome.desktop.interface gtk-theme 'rose-pine-moon-gtk'
-    gsettings set org.gnome.desktop.interface icon-theme 'Papirus-Dark'
-    gsettings set org.gnome.desktop.interface cursor-theme 'miku-cursor-linux'
+bar {
+  swaybar_command waybar
 }
+seat seat0 xcursor_theme miku-cursor-linux 24
+exec_always gsettings set org.gnome.desktop.interface gtk-theme 'rose-pine-moon-gtk'
+exec_always gsettings set org.gnome.desktop.interface icon-theme 'Papirus-Dark'
+exec_always gsettings set org.gnome.desktop.interface cursor-theme 'miku-cursor-linux'
 
 
 exec dbus-update-activation-environment --systemd DISPLAY WAYLAND_DISPLAY SWAYSOCK XDG_CURRENT_DESKTOP=sway
