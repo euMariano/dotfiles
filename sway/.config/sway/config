@@ -94,10 +94,11 @@ for_window [app_id="pavucontrol"] floating enable, resize set 800 600
 for_window [app_id="blueman-manager"] floating enable, resize set 800 600
 for_window [app_id="nm-connection-editor"] floating enable, resize set 800 600
 for_window [app_id="io.missioncenter.MissionCenter"] floating enable, resize set 800 600
+for_window [app_id="org.speedcrunch.SpeedCrunch"] floating enable, resize set 800 600 
 # for_window [app_id="janela-flutuante"] floating enable, resize set 1000 700
 
 # Centraliza automaticamente essas janelas flutuantes
-for_window [app_id="pavucontrol|blueman-manager|nm-connection-editor|io.missioncenter.MissionCenter"] move position center
+for_window [app_id="pavucontrol|blueman-manager|nm-connection-editor|io.missioncenter.MissionCenter|org.speedcrunch.SpeedCrunch"] move position center
 
 gaps inner 4px
 gaps outer 4px
@@ -263,6 +264,7 @@ bindsym $mod+r mode "resize"
     # Special keys to adjust brightness via brightnessctl
     bindsym --locked XF86MonBrightnessDown exec brightnessctl set 5%-
     bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
+    bindsym --locked XF86Calculator exec speedcrunch
     # Special key to take a screenshot with grim
     bindsym Print exec grim -g "$(slurp)" - | swappy -f -
     exec_always nm-applet --indicator

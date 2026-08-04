@@ -1,0 +1,23 @@
+[[language]]
+name = "c"
+auto-format = true
+language-servers = ["clangd"]
+
+[[language]]
+name="python"
+language-servers=["pyright", "ruff"]
+auto-format=true
+formatter = { command="ruff", args=["format", "-"] }
+
+
+[language-server.clangd]
+command = "clangd"
+args = ["--background-index", "--clang-tidy", "--header-insertion=never"]
+
+[language-server.pyright]
+command="pyright-langserver"
+args=["--stdio"]
+
+[language-server.ruff]
+command="ruff"
+args=["server"]

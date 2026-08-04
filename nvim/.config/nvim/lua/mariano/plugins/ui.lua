@@ -1,0 +1,6 @@
+require("gitsigns").setup({})
+require("dressing").setup({})
+require('render-markdown').setup({})
+require("colorizer").setup({})
+require("fidget").setup({})
+require("lualine").setup({})

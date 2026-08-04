@@ -1,9 +1,21 @@
-require("vim._core.ui2").enable({})
+vim.loader.enable()
 
-require("options")
-require("keymaps")
-require("commands")
-require("pack")
+vim.g.mapleader = ' '
+vim.g.maplocalleader = ' '
 
-require("rose-pine").setup()
-vim.cmd("colorscheme rose-pine")
+require('vim._core.ui2').enable({
+	enable = true,
+	msg = {
+        target = "cmd",
+        pager = { height = 0.5 },
+        dialog = { height = 0.5 },
+        cmd    = { height = 0.5 },
+        msg   = { height = 0.5, timeout = 4500 },
+	}
+})
+
+
+require("mariano.core")
+require("mariano.pack")
+require("mariano.commands")
+require("current-theme")
